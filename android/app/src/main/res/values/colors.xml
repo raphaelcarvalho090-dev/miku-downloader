@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Fundos -->
+    <color name="bg_light">#FFF0F5</color>
+    <color name="card_bg">#FFE4EF</color>
+    <color name="card_border">#F3BCD3</color>
+
+    <!-- Destaques rosa -->
+    <color name="pastel_pink">#F7A8C4</color>
+    <color name="accent_pink">#D94D82</color>
+    <color name="accent_hover">#C03B6E</color>
+    <color name="accent_disabled">#E5A5BE</color>
+
+    <!-- Caixas de texto e controles -->
+    <color name="entry_bg">#FFFFFF</color>
+    <color name="entry_border">#E9A4BE</color>
+    <color name="placeholder_text">#B07C93</color>
+
+    <!-- Seletor e dropdown -->
+    <color name="segment_bg">#F6D1E0</color>
+    <color name="dropdown_button">#F2A8C4</color>
+    <color name="dropdown_menu_bg">#FFF7FA</color>
+
+    <!-- Barra de progresso -->
+    <color name="progress_track">#F5CEDD</color>
+    <color name="progress_fill">#D94D82</color>
+
+    <!-- Textos -->
+    <color name="text_dark">#4A1D33</color>
+    <color name="text_muted">#7D4860</color>
+    <color name="white">#FFFFFF</color>
+
+    <!-- Status -->
+    <color name="status_waiting">#7D4860</color>
+    <color name="status_downloading">#C03B6E</color>
+    <color name="status_done">#2D7A58</color>
+    <color name="status_error">#B5234A</color>
+</resources>

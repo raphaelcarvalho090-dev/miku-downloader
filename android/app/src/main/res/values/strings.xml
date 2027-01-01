@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Miku Downloader</string>
+    <string name="url_placeholder">Cole o link do YouTube aqui…</string>
+    <string name="mode_video">Vídeo completo</string>
+    <string name="mode_audio">Somente áudio</string>
+    <string name="quality_best">Melhor qualidade</string>
+    <string name="quality_audio_mp3">MP3 (192 kbps)</string>
+    <string name="btn_download">BAIXAR</string>
+    <string name="btn_downloading">BAIXANDO…</string>
+    <string name="status_waiting">Aguardando</string>
+    <string name="status_done">Concluído</string>
+    <string name="status_error">Erro</string>
+    <string name="detail_default">Os arquivos são salvos na pasta Downloads</string>
+    <string name="detail_checking">Verificando qualidades disponíveis…</string>
+</resources>
